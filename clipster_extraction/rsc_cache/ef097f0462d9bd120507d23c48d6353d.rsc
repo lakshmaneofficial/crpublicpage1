@@ -1,0 +1,30 @@
+4:"$Sreact.fragment"
+5:"/_next/static/chunks/3nh5e9zzd5goc.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+6:"/_next/static/chunks/3k50oamuwrwq5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+7:"/_next/static/chunks/1kd_q3psf3zeq.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+8:"/_next/static/chunks/0lir1k4r1l4cm.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+9:"/_next/static/chunks/2n97nfn8_114c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+a:"/_next/static/chunks/22c16novhe-40.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+b:"/_next/static/chunks/10g7opaxg87a5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+c:"/_next/static/chunks/238coz1ax20r7.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+d:"/_next/static/chunks/1nlye5t6wt0xg.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+e:"/_next/static/chunks/3sm0fq177bcw1.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+f:"/_next/static/chunks/3p80kmh_h-css.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+10:"/_next/static/chunks/27r10sk_jcf5c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+11:"/_next/static/chunks/01mvoyk6ycc98.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+12:"/_next/static/chunks/3-d7fev2vro5h.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+13:"/_next/static/chunks/0kgo6mi0yiior.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+14:"/_next/static/chunks/25nnpg9o375-e.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+15:"/_next/static/chunks/3-ittcw8vdkpf.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+16:"ViewportBoundary"
+17:I[557609,["$5","$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15"],"$16"]
+19:"MetadataBoundary"
+1a:I[557609,["$5","$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15"],"$19"]
+1b:"$Sreact.suspense"
+3:[["children",{"s":"__PAGE__"}]]
+2:[["children",{"s":"brands","c":"$Q3"}]]
+1:[["children",{"s":"(landing)","c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L17","7FCAW72dTJipKk0D5W6Lmv",{"children":"$L18"}],["$","$L1a","7FCAW72dTJipKk0D5W6Lmm",{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}]]}],"p":false,"v":null}}}
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+1d:I[582618,["$5","$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15"],"IconMark"]
+1c:[["$","title","0",{"children":"Clipping Campaigns for Brands | Clipster"}],["$","meta","1",{"name":"description","content":"Get your brand in front of millions with a clipping campaign. 460K+ creators post on TikTok, Reels and Shorts. Pay only for verified views."}],["$","link","2",{"rel":"canonical","href":"https://www.clipster.com/brands"}],["$","meta","3",{"property":"og:title","content":"Clipster | Clipping Campaign Platform"}],["$","meta","4",{"property":"og:description","content":"Launch clipping, UGC and music campaigns with 460K+ creators. Pay only for verified views and track every post live in one dashboard."}],["$","meta","5",{"property":"og:url","content":"https://www.clipster.com/brands"}],["$","meta","6",{"property":"og:site_name","content":"Clipster"}],["$","meta","7",{"property":"og:image","content":"https://www.clipster.com/meta-image.jpeg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Clipster — the performance-based creator network"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Clipster | Clipping Campaign Platform"}],["$","meta","14",{"name":"twitter:description","content":"Launch clipping, UGC and music campaigns with 460K+ creators. Pay only for verified views and track every post live in one dashboard."}],["$","meta","15",{"name":"twitter:image","content":"https://www.clipster.com/meta-image.jpeg"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2dc9jbmdploko.png?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","sizes":"180x180","type":"image/png"}],["$","$L1d","17",{}]]

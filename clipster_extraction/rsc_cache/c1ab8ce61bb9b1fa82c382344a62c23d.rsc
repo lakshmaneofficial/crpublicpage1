@@ -1,0 +1,160 @@
+1:"$Sreact.fragment"
+6:"/_next/static/chunks/3nh5e9zzd5goc.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+7:"/_next/static/chunks/3k50oamuwrwq5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+8:"/_next/static/chunks/1kd_q3psf3zeq.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+9:"/_next/static/chunks/0lir1k4r1l4cm.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+a:"/_next/static/chunks/2n97nfn8_114c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+b:"/_next/static/chunks/22c16novhe-40.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+c:"/_next/static/chunks/10g7opaxg87a5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+d:"/_next/static/chunks/238coz1ax20r7.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+e:"/_next/static/chunks/1nlye5t6wt0xg.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+f:"/_next/static/chunks/3sm0fq177bcw1.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+10:"/_next/static/chunks/3p80kmh_h-css.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+11:"/_next/static/chunks/27r10sk_jcf5c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+12:"/_next/static/chunks/01mvoyk6ycc98.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+13:"/_next/static/chunks/3-d7fev2vro5h.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+14:"/_next/static/chunks/0kgo6mi0yiior.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+15:"/_next/static/chunks/25nnpg9o375-e.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+16:"/_next/static/chunks/3-ittcw8vdkpf.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+17:I[332435,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"default"]
+18:I[931404,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"default"]
+1e:I[557609,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"OutletBoundary"]
+1f:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[557609,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$21"]
+24:"MetadataBoundary"
+25:I[557609,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$24"]
+:HL["/_next/static/chunks/2t4gc303vgkkb.css?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","style"]
+19:X
+1c:[["children",{"s":"__PAGE__","d":{"r":["$","$1","c",{"children":["$L1d",[["$","script","script-0",{"src":"/_next/static/chunks/3-6jucwr3ja8s.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/38gvxuwv7hdt3.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}]],["$","$L1e",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}],"p":false,"v":null}}]]
+1b:[["children",{"s":{"n":"article_slug","t":"d","k":"how-do-i-contact-support","s":[]},"d":{"r":["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$19"},"c":"$Q1c"}]]
+1a:[["children",{"s":{"n":"section_slug","t":"d","k":"help-and-support","s":[]},"d":{"r":["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$19"},"c":"$Q1b"}]]
+5:[["children",{"s":"help-centre","d":{"r":["$","$1","c",{"children":[null,["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$19"},"c":"$Q1a"}]]
+3:[["children",{"s":"desktop","d":{"r":["$","$1","c",{"children":[null,"$L4"]}],"p":false,"v":null},"c":"$Q5"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2t4gc303vgkkb.css?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3nh5e9zzd5goc.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3k50oamuwrwq5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1kd_q3psf3zeq.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/0lir1k4r1l4cm.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/2n97nfn8_114c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/_next/static/chunks/22c16novhe-40.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/_next/static/chunks/10g7opaxg87a5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-7",{"src":"/_next/static/chunks/238coz1ax20r7.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-8",{"src":"/_next/static/chunks/1nlye5t6wt0xg.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-9",{"src":"/_next/static/chunks/3sm0fq177bcw1.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-10",{"src":"/_next/static/chunks/3p80kmh_h-css.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-11",{"src":"/_next/static/chunks/27r10sk_jcf5c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-12",{"src":"/_next/static/chunks/01mvoyk6ycc98.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-13",{"src":"/_next/static/chunks/3-d7fev2vro5h.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-14",{"src":"/_next/static/chunks/0kgo6mi0yiior.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-15",{"src":"/_next/static/chunks/25nnpg9o375-e.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}],["$","script","script-16",{"src":"/_next/static/chunks/3-ittcw8vdkpf.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22","KwOtOMJkGhJ0jviSH_Xpev",{"children":"$L23"}],["$","$L25","KwOtOMJkGhJ0jviSH_Xpem",{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":"$L26"}]}],null]}]]}],"p":false,"v":null}}}
+27:I[174412,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"SidebarProvider"]
+28:I[851202,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"DesktopSidebar"]
+29:I[290872,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"DesktopHeader"]
+2a:I[964937,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"DesktopMain"]
+2b:"DesktopGuestFooter"
+2c:I[789272,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$2b"]
+2d:"HowItWorksWrapper"
+2e:I[985004,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$2d"]
+2f:"CreatorsSignInWrapper"
+30:I[575548,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$2f"]
+31:"NichePickerResponsiveDialog"
+32:I[691920,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$31"]
+33:I[154008,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"OnboardingHost"]
+34:"AccountsUnlinkedResponsiveDialog"
+35:I[630951,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$34"]
+36:I[792426,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"WrappedHost"]
+37:"NotificationToastDesktop"
+38:I[615000,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$37"]
+19:C
+4:["$","$L27",null,{"defaultOpen":true,"children":["$","div",null,{"className":"bg-interface-surface-canvas flex","children":[["$","div",null,{"className":"sticky top-0 h-dvh shrink-0","children":["$","$1f",null,{"children":["$","$L28",null,{}]}]}],["$","div",null,{"className":"gap-lg pb-lg flex min-w-0 flex-1 flex-col","children":[["$","$L29",null,{}],["$","$L2a",null,{"children":["$","$L17",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L2c",null,{}]]}],["$","$L2e",null,{}],["$","$1f",null,{"children":["$","$L30",null,{}]}],["$","$L32",null,{}],["$","$L33",null,{}],["$","$L35",null,{}],["$","$1f",null,{"children":["$","$L36",null,{}]}],["$","$L38",null,{}]]}]}]
+23:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+39:"/_next/static/chunks/3-6jucwr3ja8s.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+3a:"/_next/static/chunks/38gvxuwv7hdt3.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+3b:"HydrationBoundary"
+3c:I[265549,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16","$39","$3a"],"$3b"]
+3d:T1045,Open a support ticket in the support channel of the Clipster Discord. Your Discord account must be linked to your Clipster account first. Most tickets are answered within 24 hours.
+
+## Before you open a ticket
+
+Many problems are fixed by these steps:
+
+- Clear your browser cache and cookies, or try a private window.
+- Try another browser (Chrome, Edge or Safari) or turn off browser extensions.
+- Update the app, or close and reopen it. You can also use the website instead.
+- Check that your account and posts are public.
+- Stats not updating? Open the submission in **My Activity** → **Submissions** and check when it refreshes next. Views only update while the campaign is running.
+
+For more fixes, see [Something isn't working. What can I try?](../help-and-support/something-isnt-working-what-can-i-try). Also check the help centre article for your topic.
+
+## How to open a ticket
+
+1. Connect your Discord in **Settings** → **Login Methods** (in the app: **Profile** → **Login methods**). Without it, you cannot open a ticket.
+2. Join the Clipster support Discord: [discord.gg/jANSrfvg2x](https://discord.gg/jANSrfvg2x) (also in the app under **Help** → **Support**). Go to the support channel.
+3. Choose a category:
+   - **General:** account questions, feature requests
+   - **Technical:** upload problems, app not loading, bugs, account issues
+   - **Content:** campaign requirements, content guidelines
+   - **Payment:** missing payment, wrong amount, payout delay
+   - **Appeals:** a rejected submission or a suspended account
+4. Fill in the form. For technical issues, add a screenshot or screen recording of the problem.
+
+### What to include
+
+- Your Clipster username
+- The post link and campaign name, if it is about a post
+- What you were trying to do and what went wrong
+- Any error message (a screenshot helps)
+- What you already tried
+
+## After you open a ticket
+
+- Our AI assistant answers first. If your case needs a person, it is passed to the support team.
+- You can have **one open ticket** at a time. Close it before you open a new one.
+- **Do not send extra messages** while you wait. Each new message moves you to the back of the queue.
+- **Do not ping team members.** Pinging staff directly gets you a temporary timeout on Discord.
+
+## Priority support
+
+Priority support is a **Gold rank** perk (\$1,000 lifetime earnings). Your tickets are handled faster. The support panel in Discord shows the current requirement. See [What are ranks, and what perks do I get?](../earnings-and-payouts/what-are-ranks-and-what-perks-do-i-get).
+
+## Not getting DMs from the Clipster Bot
+
+1. Check your Discord is connected in **Settings** → **Login Methods**.
+2. Check you are on the right Discord account.
+3. Allow DMs from server members (User Settings → Privacy & Safety).
+4. Check your message requests, and that the bot is not blocked.
+
+## Can't chat in the Discord?
+
+General chat needs at least **\$1 in earnings**. After you reach \$1, the chat role is added automatically. This can take up to one hour. General chat is not available on every Clipster server.
+
+## Reporting another creator
+
+You can report someone for stealing your clips or for suspected viewbotting. Open a ticket and add screenshots, their Clipster username, and links to the original and copied posts. The team reviews every report. The actions taken may not be shared with you.
+
+## Becoming a Community Helper or joining the team
+
+- **Community Helper:** read the requirements on the [Community Helper Program page](https://app.notion.com/p/2814a057b8c9803e96c8db24d5aa0eda). If you meet them, open a support ticket.
+- **Jobs:** see open roles in the Jobs section on [clipster.gg](https://www.clipster.gg/). Follow up on an application by email. Support can't see application status.
+
+## Other ways to reach us
+
+- **No Discord?** Use the [Contact Us](https://www.clipster.gg/contact-us) form and choose "I need help with something". Add your Clipster username and email.
+- **Suspended account:** use the Suspended Account appeal. See [Why was my account suspended, and can I appeal?](../reviews-appeals-and-suspensions/why-was-my-account-suspended-and-can-i-appeal).1d:["$","div",null,{"className":"text-text-default pb-6xl w-full","children":["$","$L3c",null,{"state":{"mutations":[],"queries":[{"dehydratedAt":1797043918554,"state":{"data":{"success":true,"data":{"slug":"how-do-i-contact-support","title":"How do I contact support?","body":"$3d","meta_description":"Contact Clipster support by opening a ticket in the Clipster Discord. Link your Discord first. Most tickets get a reply within 24 hours.","section":{"slug":"help-and-support","title":"Help and support"},"updated_at":"2026-11-27T12:11:28.03527Z"},"metadata":{"duration":2.929},"timestamp":"2026-12-12T02:51:58.511950172Z"},"dataUpdateCount":1,"dataUpdatedAt":1797043918554,"error":null,"errorUpdateCount":0,"errorUpdatedAt":0,"fetchFailureCount":0,"fetchFailureReason":null,"fetchMeta":null,"isInvalidated":false,"status":"success","fetchStatus":"idle"},"queryKey":["help-center","creators","article",{"section_slug":"help-and-support","article_slug":"how-do-i-contact-support"}],"queryHash":"[\"help-center\",\"creators\",\"article\",{\"article_slug\":\"how-do-i-contact-support\",\"section_slug\":\"help-and-support\"}]"}]},"children":"$L3e"}]}]
+3f:"HelpCentreArticle"
+40:I[802377,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16","$39","$3a"],"$3f"]
+3e:["$","$L40",null,{"section_slug":"help-and-support","article_slug":"how-do-i-contact-support"}]
+41:I[129228,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],""]
+43:I[617945,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"ThemeProvider"]
+44:I[406836,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"EnvProvider"]
+45:"QueryClientProvider"
+46:I[583989,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$45"]
+47:I[250335,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"NuqsAdapter"]
+48:"SessionRefresher"
+49:I[860914,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$48"]
+4a:I[31665,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"ViewportSync"]
+4b:"AnalyticsContextProvider"
+4c:I[1116,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$4b"]
+4d:"AnalyticsIdentity"
+4e:I[320377,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$4d"]
+4f:"FingerprintProvider"
+50:I[289409,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$4f"]
+51:"/_next/static/chunks/1czdget2-fk2_.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+52:I[315583,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16","$51"],"default"]
+53:"/_next/static/chunks/2z3f9ke_gy2ql.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+54:I[785333,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16","$53"],"default"]
+55:I[666087,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"Toast"]
+56:"AccountLinkedToast"
+57:I[94067,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$56"]
+58:I[647188,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"OAuthErrorToast"]
+:HL["/fonts/Geist-Variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+42:["$","iframe",null,{"src":"https://www.googletagmanager.com/ns.html?id=GTM-PJKDGQVZ","height":"0","width":"0","style":{"display":"none","visibility":"hidden"},"title":"Google Tag Manager"}]
+2:["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preload","href":"/fonts/Geist-Variable.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.toggle('mobile', false && !([\"/\",\"/music\",\"/streamers\",\"/gaming\",\"/movies\",\"/brands\",\"/gta6\",\"/reviews\",\"/blog\",\"/vs/content-rewards\",\"/vs/clipping\",\"/vs/vyro\",\"/about\"].includes(location.pathname) || [\"/blog/\"].some((prefix) => location.pathname.startsWith(prefix))))"}}],["$","script",null,{"id":"discord:component-embed","type":"application/json","dangerouslySetInnerHTML":{"__html":"{\"component\":{\"type\":17,\"accent_color\":14753608,\"components\":[{\"type\":9,\"components\":[{\"type\":10,\"content\":\"# Clipster\"}],\"accessory\":{\"type\":11,\"media\":{\"url\":\"https://www.clipster.com/favicon.png\"}}},{\"type\":1,\"components\":[{\"type\":2,\"style\":5,\"url\":\"https://clipster.onelink.me/2HTk/nav?af_web_dp=https%3A%2F%2Fwww.clipster.com%2Fdiscover&deep_link_value=screen%3DDiscoverCampaigns\",\"label\":\"Open App\"},{\"type\":2,\"style\":5,\"url\":\"https://discord.gg/clipster\",\"label\":\"Join Discord\"}]}]}}"}}],["$","$L41",null,{"id":"google-tag-manager","strategy":"beforeInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer',\"GTM-PJKDGQVZ\");"}],[["$","$L41",null,{"id":"google-analytics-bootstrap","strategy":"beforeInteractive","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config',\"G-Q56TZD7NF2\");"}],["$","$L41",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-Q56TZD7NF2","strategy":"afterInteractive"}]]]}],["$","body",null,{"className":"bg-interface-surface-canvas antialiased","children":[["$","noscript",null,{"children":"$42"}],["$","$L43",null,{"children":["$","$L44",null,{"env":{"FIREBASE_CONFIG":{"apiKey":"AIzaSyDo9g4aYP7oQoDQu1u12Rm9sdcMy_Ken5c","authDomain":"clipster-prod-web.firebaseapp.com","projectId":"clipster-prod-web","storageBucket":"clipster-prod-web.firebasestorage.app","messagingSenderId":"395952605062","appId":"1:395952605062:web:1527306f57e2cb9c8a4e07"},"FINGERPRINT_API_KEY":"jvmId1CvKkZ7GXOwCtV5","FINGERPRINT_ENDPOINTS":"https://clipster.com/A4LHKlTDqozZmUDO","NODE_ENV":"production","ENV":"prod","CLOCK_SKEW_BUFFER_MS":0,"REFRESH_WINDOW_MS":0,"CREATORS_APP_ORIGIN":"https://www.clipster.com/"},"children":["$","$L46",null,{"children":["$","$L3c",null,{"state":{"mutations":[],"queries":[]},"children":["$","$L47",null,{"children":[["$","$L49",null,{}],["$","$L4a",null,{}],["$","$L4c",null,{"apiKey":"128ff060f6fec4d18dac5012b945b6c8","environment":"prod","ga4MeasurementId":"G-Q56TZD7NF2","surface":"creator_web","webVersion":null,"children":[["$","$L4e",null,{}],["$","$L50",null,{"apiKey":"jvmId1CvKkZ7GXOwCtV5","endpoints":"https://clipster.com/A4LHKlTDqozZmUDO","children":[["$","$L17",null,{"parallelRouterKey":"children","error":"$52","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/1czdget2-fk2_.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","async":true,"nonce":"$undefined"}]],"template":["$","$L18",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L54",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L55",null,{}],["$","$L57",null,{}],["$","$L58",null,{}]]}]]}]]}]}]}]}]}]]}]]}]
+59:I[582618,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"IconMark"]
+20:null
+26:[["$","title","0",{"children":"How do I contact support? - Help Centre | Clipster"}],["$","meta","1",{"name":"description","content":"Contact Clipster support by opening a ticket in the Clipster Discord. Link your Discord first. Most tickets get a reply within 24 hours."}],["$","link","2",{"rel":"canonical","href":"https://www.clipster.com/help-centre/help-and-support/how-do-i-contact-support"}],["$","meta","3",{"property":"og:title","content":"How do I contact support? - Help Centre | Clipster"}],["$","meta","4",{"property":"og:description","content":"Contact Clipster support by opening a ticket in the Clipster Discord. Link your Discord first. Most tickets get a reply within 24 hours."}],["$","meta","5",{"property":"og:url","content":"https://www.clipster.com/help-centre/help-and-support/how-do-i-contact-support"}],["$","meta","6",{"property":"og:site_name","content":"Clipster"}],["$","meta","7",{"property":"og:image","content":"https://www.clipster.com/meta-image.jpeg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Clipster — the performance-based creator network"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"How do I contact support? - Help Centre | Clipster"}],["$","meta","14",{"name":"twitter:description","content":"Contact Clipster support by opening a ticket in the Clipster Discord. Link your Discord first. Most tickets get a reply within 24 hours."}],["$","meta","15",{"name":"twitter:image","content":"https://www.clipster.com/meta-image.jpeg"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2dc9jbmdploko.png?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","sizes":"180x180","type":"image/png"}],["$","$L59","17",{}]]

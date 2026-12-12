@@ -1,0 +1,8 @@
+<!doctype html><html><body style="margin:0;background:#222">
+<h3 style="color:#fff;font:14px sans-serif;margin:4px">A: plain cross-origin iframe (no allow)</h3>
+<iframe id="a" src="http://localhost:8000/music" width="1200" height="500"></iframe>
+<h3 style="color:#fff;font:14px sans-serif;margin:4px">B: iframe WITH allow="autoplay"</h3>
+<iframe id="b" src="http://localhost:8000/music" allow="autoplay" width="1200" height="500"></iframe>
+<h3 style="color:#fff;font:14px sans-serif;margin:4px">C: sandbox="allow-scripts" only (no allow-same-origin, no allow=autoplay)</h3>
+<iframe id="c" src="http://localhost:8000/music" sandbox="allow-scripts" width="1200" height="500"></iframe>
+</body></html>

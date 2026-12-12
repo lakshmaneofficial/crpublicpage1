@@ -1,0 +1,58 @@
+{
+  "task": "FOR CREATORS -> PUBLIC DISCOVER CAMPAIGNS (NO LOGIN REQUIRED)",
+  "date": "2026-12-11",
+  "root_cause": {
+    "summary": "The Discover page's axios client (chunk 1nlye5t6wt0xg.js) reads BASE_API_URL from /api/runtime/env = 'https://api.clipster.com' and calls the API cross-origin from the preview origin. api.clipster.com CORS preflight only allows clipster.com origins, so every public call (GET /campaigns/public, /campaigns/niches, /auth/identify, /announcements) was REFUSED by the browser -> UI showed \"Couldn't reach Clipster - We couldn't load campaigns\" and \"All campaigns, 0 campaigns\".",
+    "evidence": {
+      "local_before": "playwright console: 'Access to fetch ... blocked by CORS policy (Redirect is not allowed for opaque request)' / 'Refused to set unsafe header' + campaigns XHR status 0",
+      "local_before_detail": "discover renders SSR shell only: 'All campaigns, 0 campaigns' + error card",
+      "original": "same calls from www.clipster.com origin succeed: /campaigns/public 200 unauthenticated, /campaigns/niches 200, /auth/identify 401 (logged-out handled by app)"
+    }
+  },
+  "api_behavior": {
+    "GET /campaigns/public": "200, real live campaign data WITHOUT login (public read)",
+    "GET /campaigns/niches": "200 without login",
+    "GET /campaigns/geo-regions": "200 without login",
+    "GET /announcements": "200 (empty list) without login",
+    "GET /auth/identify": "401 AUTH_USER_NOT_FOUND logged-out -> passed through unchanged (same as original; app treats as logged-out)",
+    "protected endpoints (/users/*, /notifications)": "real upstream 401/400 passed through when logged out - auth NOT weakened, no private data exposed",
+    "cors": "browser now calls same-origin paths; proxy adds Origin/Referer: https://www.clipster.com + forwards Authorization/Content-Type/X-Fee-Model",
+    "set_cookie": "upstream Set-Cookie never forwarded (no session aliasing)"
+  },
+  "files_modified": [
+    "serve.py ONLY (static mirror site/ files untouched, including site/api/runtime/env which must not be overwritten)"
+  ],
+  "changes": [
+    "1. dynamic GET /api/runtime/env -> {\"BASE_API_URL\":\"\",\"NODE_ENV\":\"production\"} with Cache-Control: no-store (empty baseURL makes axios call same-origin)",
+    "2. same-origin API proxy in _route(GET) + do_POST for prefixes /campaigns /auth /announcements /notifications /users -> https://api.clipster.com (forward method/query/body + Authorization/Content-Type/X-Fee-Model; Origin/Referer www.clipster.com; pass through HTTPError statuses incl. 401; 3-attempt retry on network errors; no-store; upstream Set-Cookie dropped). /brands is a site PAGE and is never proxied.",
+    "3. /discover/<slug> extensionless miss -> live HTML proxy + beacon injection (skip when is_rsc) for direct detail URLs"
+  ],
+  "browser_flows": {
+    "environment": "headless chromium 1440x900, no login anywhere",
+    "checks_passed": "30/30",
+    "flows": {
+      "F1 homepage opens without login": "PASS (h1 visible)",
+      "F2 For creators -> /discover": "PASS (a[href=/discover] click lands /discover, no login redirect, SOFT nav)",
+      "F3 listings render no login": "PASS (6 featured + 26 list cards; no 'Couldn't reach Clipster'/'Not authenticated'/'Please log in'/'Authentication required'; 0 CORS errors; announcements no longer local 404)",
+      "F4 refresh keeps listings": "PASS (6 featured / 26 list cards after reload)",
+      "F5 search": "PASS (typing JAMSkins -> only JAMSkins results, Fired Up gone; clearing restores)",
+      "F6 category All/Music/Clipping/Logo/UGC": "PASS (each applies - request or content change)",
+      "F6 platform Instagram/TikTok/YouTube/X": "PASS (aria-label buttons, each applies)",
+      "F6 sort": "PASS (combobox Popular/Newest/Highest Rate/Most Budget Left - Newest applies)",
+      "F6 niche": "PASS (dialog with live niches: Streamers, Podcasts, Artists, Brands, Tech, Business... - selection applies)",
+      "F7 detail": "PASS (opens /discover?openedCampaignId=<uuid> dialog with public rewards data $1,000 per 1M views, no login wall)",
+      "F8 Submit Content logged out": "PASS -> login/signup prompt (Log In/Sign Up, dialogs) - IDENTICAL to original site reference behavior (same URL, same words, wall=[])",
+      "F9 only that action gated": "PASS (no full-page auth wall, still on /discover, detail remains browsable)",
+      "F10 Log In button": "PASS (login/signup dialog with form opens)",
+      "F11 authenticated dashboard": "NOT TESTABLE - no credentials in this environment; protected endpoints verified to return real upstream 401 logged-out (auth unchanged). Logged-in flow uses the same proxy paths with Authorization forwarded."
+    }
+  },
+  "regression": {
+    "home_to_discover_soft": true,
+    "home_to_music_soft": true,
+    "music_page": "h=9986, 83 videos, 0 broken images, 0 non-401 console errors",
+    "deployment_id_softnav_fix": "intact (x-nextjs-deployment-id on flights unchanged)"
+  },
+  "toolchain": "No TypeScript/ESLint/Next.js project exists in this environment (static mirror + Python serve.py; filesystem-wide search found no package.json/tsconfig/middleware.ts). python3 -m py_compile(serve.py)=OK is the available static check; the 30-check Playwright suite + curl proxy probes are the available test/build equivalents. Nothing to commit/push - no git operations performed.",
+  "console_note": "Logged-out console shows api /auth/identify 401 - SAME as the original site (parity), not an error introduced by this fix."
+}

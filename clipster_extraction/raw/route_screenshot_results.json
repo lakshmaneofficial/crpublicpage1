@@ -1,0 +1,366 @@
+[
+ {
+  "route": "/",
+  "status": 200,
+  "title": "Clipster | Clipping Campaign Platform",
+  "h": 7259,
+  "ok": true
+ },
+ {
+  "route": "/about",
+  "status": 200,
+  "title": "About Clipster | Clipping and Creator Campaign Platform",
+  "ok": false,
+  "err": "Page.screenshot: Timeout 90000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+ },
+ {
+  "route": "/blog",
+  "status": 200,
+  "title": "Clipster Blog | Clipping, UGC & Music Campaigns",
+  "h": 2420,
+  "ok": true
+ },
+ {
+  "route": "/blog/authors/turan-selvi",
+  "status": 200,
+  "title": "Turan Selvi, Founder, CEO | Clipster Blog",
+  "h": 1885,
+  "ok": true
+ },
+ {
+  "route": "/blog/gta-6-clipping-campaign",
+  "status": 200,
+  "title": "Why Your Music or Brand Needs a GTA 6 Clipping Campaign",
+  "h": 11623,
+  "ok": true
+ },
+ {
+  "route": "/blog/how-to-promote-music-on-tiktok",
+  "status": 200,
+  "title": "How to Promote Music on TikTok in 2027",
+  "h": 16574,
+  "ok": true
+ },
+ {
+  "route": "/brand-tou",
+  "status": 200,
+  "title": "Brand Terms of Use | Clipster",
+  "h": 7451,
+  "ok": true
+ },
+ {
+  "route": "/brands",
+  "status": 200,
+  "title": "Clipping Campaigns for Brands | Clipster",
+  "h": 6645,
+  "ok": true
+ },
+ {
+  "route": "/contact-us",
+  "status": 200,
+  "title": "Contact Us | Clipster",
+  "h": 1019,
+  "ok": true
+ },
+ {
+  "route": "/creator-tou",
+  "status": 200,
+  "title": "Creator Terms of Use | Clipster",
+  "h": 8695,
+  "ok": true
+ },
+ {
+  "route": "/discover",
+  "status": 200,
+  "title": "Clipping Campaigns | Clipster",
+  "h": 1111,
+  "ok": true
+ },
+ {
+  "route": "/do-not-sell",
+  "status": 200,
+  "title": "Do Not Sell or Share My Personal Information | Clipster",
+  "h": 1973,
+  "ok": true
+ },
+ {
+  "route": "/gaming",
+  "status": 200,
+  "title": "Clipping Campaigns for Games | Clipster",
+  "h": 6645,
+  "ok": true
+ },
+ {
+  "route": "/general-campaign-rules",
+  "status": 200,
+  "title": "Content Rules for Campaigns | Clipster",
+  "h": 1861,
+  "ok": true
+ },
+ {
+  "route": "/general-tou",
+  "status": 200,
+  "title": "General Terms of Use | Clipster",
+  "h": 7931,
+  "ok": true
+ },
+ {
+  "route": "/gta6",
+  "status": 200,
+  "title": "Clipster for GTA 6 | Clipping & UGC Platform",
+  "h": 8578,
+  "ok": true
+ },
+ {
+  "route": "/help",
+  "status": 200,
+  "title": "Support and Contact Options | Clipster",
+  "h": 2009,
+  "ok": true
+ },
+ {
+  "route": "/help-centre",
+  "status": 200,
+  "title": "Help Centre | Clipster",
+  "h": 1033,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/campaigns-and-rules",
+  "status": 200,
+  "title": "Campaigns and rules - Help Centre | Clipster",
+  "h": 1021,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/campaigns-and-rules/how-do-campaigns-work",
+  "status": 200,
+  "title": "How do campaigns work? - Help Centre | Clipster",
+  "h": 3766,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/campaigns-and-rules/what-do-logo-and-music-campaigns-require",
+  "status": 200,
+  "title": "What do logo and music campaigns require? - Help Centre | Clipster",
+  "h": 2575,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/campaigns-and-rules/what-rules-does-every-clip-need-to-follow",
+  "status": 200,
+  "title": "What rules does every clip need to follow? - Help Centre | Clipster",
+  "h": 3361,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/earnings-and-payouts",
+  "status": 200,
+  "title": "Earnings and payouts - Help Centre | Clipster",
+  "h": 1078,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/earnings-and-payouts/how-do-i-withdraw-my-earnings-and-what-are-the-fees",
+  "status": 200,
+  "title": "How do I withdraw, and what are the payment methods and fees? - Help Centre | Clipster",
+  "h": 4186,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/earnings-and-payouts/how-does-invite-and-earn-work",
+  "status": 200,
+  "title": "How does Invite & Earn work? - Help Centre | Clipster",
+  "h": 2561,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/earnings-and-payouts/what-are-ranks-and-what-perks-do-i-get",
+  "status": 200,
+  "title": "What are ranks, and what perks do I get? - Help Centre | Clipster",
+  "h": 2644,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/earnings-and-payouts/when-do-i-get-paid",
+  "status": 200,
+  "title": "When do I get paid? - Help Centre | Clipster",
+  "h": 2854,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/getting-started",
+  "status": 200,
+  "title": "Getting started - Help Centre | Clipster",
+  "h": 1078,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/getting-started/how-do-i-get-notified-about-new-campaigns",
+  "status": 200,
+  "title": "How do I get the Clipster app and campaign alerts? - Help Centre | Clipster",
+  "h": 1971,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/getting-started/how-do-i-set-up-my-account-and-link-my-socials",
+  "status": 200,
+  "title": "How do I sign up and link my socials? - Help Centre | Clipster",
+  "h": 3452,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/getting-started/how-does-clipster-work",
+  "status": 200,
+  "title": "What is Clipster and how does it work? - Help Centre | Clipster",
+  "h": 2496,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/getting-started/what-do-these-clipster-terms-mean",
+  "status": 200,
+  "title": "What do these Clipster terms mean? - Help Centre | Clipster",
+  "h": 2169,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/help-and-support",
+  "status": 200,
+  "title": "Help and support - Help Centre | Clipster",
+  "h": 964,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/help-and-support/how-do-i-contact-support",
+  "status": 200,
+  "title": "How do I contact support? - Help Centre | Clipster",
+  "h": 2872,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/help-and-support/something-isnt-working-what-can-i-try",
+  "status": 200,
+  "title": "Something isn't working. What can I try? - Help Centre | Clipster",
+  "h": 2995,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/reviews-appeals-and-suspensions",
+  "status": 200,
+  "title": "Reviews, appeals and suspensions - Help Centre | Clipster",
+  "h": 1021,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/reviews-appeals-and-suspensions/how-do-i-appeal-a-rejected-clip",
+  "status": 200,
+  "title": "How do I appeal a rejected clip? - Help Centre | Clipster",
+  "h": 2886,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/reviews-appeals-and-suspensions/why-was-my-account-suspended-and-can-i-appeal",
+  "status": 200,
+  "title": "Why was my account suspended, and can I appeal? - Help Centre | Clipster",
+  "h": 2414,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/reviews-appeals-and-suspensions/why-was-my-clip-rejected",
+  "status": 200,
+  "title": "Why was my clip rejected? - Help Centre | Clipster",
+  "h": 3768,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/submissions-and-views",
+  "status": 200,
+  "title": "Submissions and views - Help Centre | Clipster",
+  "h": 1078,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/submissions-and-views/how-do-i-submit-a-clip-and-what-counts-as-a-valid-post",
+  "status": 200,
+  "title": "How do I submit a clip, and what counts as a valid post? - Help Centre | Clipster",
+  "h": 4317,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/submissions-and-views/how-do-view-refreshes-work",
+  "status": 200,
+  "title": "How do view refreshes work? - Help Centre | Clipster",
+  "h": 1887,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/submissions-and-views/what-happens-if-my-post-is-deleted-removed-or-goes-offline",
+  "status": 200,
+  "title": "What happens if my post is deleted, removed or goes offline? - Help Centre | Clipster",
+  "h": 2625,
+  "ok": true
+ },
+ {
+  "route": "/help-centre/submissions-and-views/why-are-my-views-or-earnings-not-what-i-expected",
+  "status": 200,
+  "title": "Why are my views or earnings not what I expected? - Help Centre | Clipster",
+  "h": 2321,
+  "ok": true
+ },
+ {
+  "route": "/movies",
+  "status": 200,
+  "title": "Clipping Campaigns for Movies | Clipster",
+  "h": 6581,
+  "ok": true
+ },
+ {
+  "route": "/privacy-policy",
+  "status": 200,
+  "title": "Privacy Statement | Clipster",
+  "h": 9539,
+  "ok": true
+ },
+ {
+  "route": "/reviews",
+  "status": 200,
+  "title": "Clipster Reviews: Is It Legit?",
+  "h": 10220,
+  "ok": true
+ },
+ {
+  "route": "/streamers",
+  "status": 200,
+  "title": "Clipping Campaigns for Streamers | Clipster",
+  "h": 6645,
+  "ok": true
+ },
+ {
+  "route": "/terms-policies",
+  "status": 200,
+  "title": "Legal and Policies | Clipster",
+  "h": 3845,
+  "ok": true
+ },
+ {
+  "route": "/vs/clipping",
+  "status": 200,
+  "title": "Clipster vs CLIPPING: A Side-by-Side Comparison",
+  "h": 9354,
+  "ok": true
+ },
+ {
+  "route": "/vs/content-rewards",
+  "status": 200,
+  "title": "Clipster vs Content Rewards: A Side-by-Side Comparison",
+  "h": 9415,
+  "ok": true
+ },
+ {
+  "route": "/vs/vyro",
+  "status": 200,
+  "title": "Clipster vs Vyro: A Side-by-Side Comparison",
+  "h": 9201,
+  "ok": true
+ }
+]
