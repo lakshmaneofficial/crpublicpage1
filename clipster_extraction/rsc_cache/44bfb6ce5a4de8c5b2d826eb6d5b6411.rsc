@@ -1,0 +1,31 @@
+5:"$Sreact.fragment"
+6:"/_next/static/chunks/3nh5e9zzd5goc.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+7:"/_next/static/chunks/3k50oamuwrwq5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+8:"/_next/static/chunks/1kd_q3psf3zeq.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+9:"/_next/static/chunks/0lir1k4r1l4cm.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+a:"/_next/static/chunks/2n97nfn8_114c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+b:"/_next/static/chunks/22c16novhe-40.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+c:"/_next/static/chunks/10g7opaxg87a5.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+d:"/_next/static/chunks/238coz1ax20r7.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+e:"/_next/static/chunks/1nlye5t6wt0xg.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+f:"/_next/static/chunks/3sm0fq177bcw1.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+10:"/_next/static/chunks/3p80kmh_h-css.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+11:"/_next/static/chunks/27r10sk_jcf5c.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+12:"/_next/static/chunks/01mvoyk6ycc98.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+13:"/_next/static/chunks/3-d7fev2vro5h.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+14:"/_next/static/chunks/0kgo6mi0yiior.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+15:"/_next/static/chunks/25nnpg9o375-e.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+16:"/_next/static/chunks/3-ittcw8vdkpf.js?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14"
+17:"ViewportBoundary"
+18:I[557609,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$17"]
+1a:"MetadataBoundary"
+1b:I[557609,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"$1a"]
+1c:"$Sreact.suspense"
+4:[["children",{"s":"__PAGE__"}]]
+3:[["children",{"s":"clipping","c":"$Q4"}]]
+2:[["children",{"s":"vs","c":"$Q3"}]]
+1:[["children",{"s":"(landing)","c":"$Q2"}]]
+0:{"q":"","i":false,"S":false,"r":"$undefined","t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$5","h",{"children":[null,["$","$L18","Wvt5AMYSGk5CLQk4a6fZlv",{"children":"$L19"}],["$","$L1b","Wvt5AMYSGk5CLQk4a6fZlm",{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}]]}],"p":false,"v":null}}}
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+1e:I[582618,["$6","$7","$8","$9","$a","$b","$c","$d","$e","$f","$10","$11","$12","$13","$14","$15","$16"],"IconMark"]
+1d:[["$","title","0",{"children":"Clipster vs CLIPPING: A Side-by-Side Comparison"}],["$","meta","1",{"name":"description","content":"Clipster vs CLIPPING (clipping.net), side by side: fees, minimums, payout timing, fake view checks and music tracking, for brands and for creators."}],["$","link","2",{"rel":"canonical","href":"https://www.clipster.com/vs/clipping"}],["$","meta","3",{"property":"og:title","content":"Clipster vs CLIPPING: A Side-by-Side Comparison"}],["$","meta","4",{"property":"og:description","content":"Clipster vs CLIPPING (clipping.net), side by side: fees, minimums, payout timing, fake view checks and music tracking, for brands and for creators."}],["$","meta","5",{"property":"og:url","content":"https://www.clipster.com/vs/clipping"}],["$","meta","6",{"property":"og:site_name","content":"Clipster"}],["$","meta","7",{"property":"og:image","content":"https://www.clipster.com/meta-image.jpeg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Clipster — the performance-based creator network"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Clipster vs CLIPPING: A Side-by-Side Comparison"}],["$","meta","14",{"name":"twitter:description","content":"Clipster vs CLIPPING (clipping.net), side by side: fees, minimums, payout timing, fake view checks and music tracking, for brands and for creators."}],["$","meta","15",{"name":"twitter:image","content":"https://www.clipster.com/meta-image.jpeg"}],["$","link","16",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.2dc9jbmdploko.png?dpl=772f3f644158ec01373ddd7ebd0ed9179bc84d14","sizes":"180x180","type":"image/png"}],["$","$L1e","17",{}]]
