@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+data/diag_log.jsonl
+# Runtime-added RSC entries are cache only; bundled route captures stay tracked.
+rsc_cache/*.json
+rsc_cache/*.rsc
